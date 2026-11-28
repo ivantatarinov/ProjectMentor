@@ -26,13 +26,14 @@
 * **Трейзе Матвей** — Аналитик / Project Manager (написание ТЗ, сбор и подготовка базы знаний, проектирование архитектуры, тестирование, документация).
 
 ## 📂 Структура репозитория
-* `docs/` — проектная документация.
-* `knowledge_base/` — исходные текстовые файлы базы знаний (`scrum.txt` и др.).
-* `src/` — исходный код индексации базы и Telegram-бота.
+* `ProjectMentor/` — исходный код бота (`main.py`), скрипты индексации и поиска (`load_knowledge.py`, `ask_rag.py`, `search_knowledge.py`) и база знаний (`knowledge_base/`).
+* `docs/` — проектная документация (ТЗ, презентация).
+* `README.md` — описание проекта и инструкция по запуску.
 * `requirements.txt` — зависимости проекта.
 
 ## 🚀 Быстрый запуск
 1. Установите зависимости: `pip install -r requirements.txt`
 2. Запустите локальный сервер Ollama с моделью: `ollama run mistral:7b-instruct`
-3. Проиндексируйте базу знаний: `python src/build_db.py` (укажите актуальное имя скрипта)
-4. Вставьте токен бота и запустите: `python src/bot.py`
+3. Проиндексируйте базу знаний: `python ProjectMentor/load_knowledge.py`
+4. Укажите токен бота в `ProjectMentor/main.py` и запустите: `python ProjectMentor/main.py`
+
