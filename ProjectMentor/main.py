@@ -11,7 +11,7 @@ from aiogram.filters import CommandStart
 from aiogram.types import Message
 
 
-TOKEN = "9132500447:AAHaBU45Rv0OsVSYqZu2WKrGnAicir0nUCE"
+TOKEN = "your_token"
 
 BASE_DIR = Path(__file__).parent
 DB_DIR = BASE_DIR / "chroma_db"
